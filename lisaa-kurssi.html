@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fi">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Mooli&display=swap" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&display=swap"
+        rel="stylesheet">
+
+    <link href="style.css" rel="stylesheet" type="text/css">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+
+    <title>Noppapolku - kurssin lisääminen</title>
+
+</head>
+
+<body>
+
+    <header class="takaisin">
+        <a href="kokonaisnakyma.html">
+            <span class="paluunuoli">arrow_back</span>
+        </a>
+
+        <img class="kuva-lisaamisnakyma" src="images/img-second.png" alt="Piirroskuva nuoresta miehestä, joka matalan pöydän ääressä läppäriä käyttäen,
+            vieressään kirjoja ja huonekasveja.">
+        <h1>Lisää tai pilko opintoja</h1>
+
+        <div class="valilehdet">
+            <a href="lisaa-valivaihe.html" class="tab">Pilko tehtävä</a>
+            <a href="lisaa-tehtava.html" class="tab">Lisää tehtävä</a>
+            <a href="lisaa-kurssi.html" class="tab aktiivinen">Lisää kurssi</a>
+        </div>
+
+    </header>
+
+    <main>
+
+        <div>
+            <form class="lomake">
+
+                <div class="lomakkeen-osa">
+                    <label>Kurssin nimi</label>
+
+                    <div class="lomakekentta">
+                        <input type="text" placeholder="Kirjoita kurssin nimi">
+                    </div>
+                </div>
+
+                <div class="lomakkeen-osa">
+                    <label>Opintopisteet</label>
+
+                    <div class="lomakekentta">
+                        <input type="number" placeholder="Esimerkki: 5">
+                    </div>
+                </div>
+
+                <div class="lomakkeen-osa">
+                    <label>Ajankohta</label>
+                    <div class="ajankohta-rivi">
+
+                        <div class="lomakkeen-osa">
+
+                            <div class="lomakekentta">
+                                <select id="lukukausi" name="lukukausi">
+                                    <option value="syksy-2026">Syksy 2026</option>
+                                    <option value="kevat-2027">Kevät 2027</option>
+                                    <option value="kesa-2027">Kesä 2027</option>
+                                </select>
+                                <span class="lomake-nuoli material-symbols-outlined">expand_more</span>
+                            </div>
+                        </div>
+
+                        <div class="lomakekentta">
+                            <select id="periodi" name="periodi">
+                                <option value="periodi-1">1. periodi</option>
+                                <option value="periodi-2">2. periodi</option>
+                                <option value="periodi-3">3. periodi</option>
+                                <option value="periodi-4">4. periodi</option>
+                                <option value="periodi-kesa">Kesäperiodi</option>
+                            </select>
+                            <span class="lomake-nuoli material-symbols-outlined">expand_more</span>
+                        </div>
+                    </div>
+                </div>
+            </form>
+
+            <div class="nappiosio">
+
+                <a href="#" class="painike tallenna-nappi">
+                    <span>Tallenna</span>
+                </a>
+
+                <a href="kokonaisnakyma.html" class="painike peruuta-nappi">
+                    <span>Peruuta</span>
+                </a>
+
+            </div>
+
+        </div>
+    </main>
+
+
+    <footer>
+        <nav class="alavalikko">
+
+            <div class="alavalikko-sisalto">
+
+                <a class="valikko-linkki aktiivinen" href="kokonaisnakyma.html">
+                    <span class="material-symbols-outlined">home</span>
+                    <span>Etusivu</span>
+                </a>
+
+                <a class="valikko-linkki" href="kurssinakyma.html">
+                    <span class="material-symbols-outlined">menu_book</span>
+                    <span>Kurssit</span>
+                </a>
+
+                <a class="valikko-linkki" href="lisaa-tehtava.html">
+                    <span class="material-symbols-outlined">add_circle_outline</span>
+                    <span>Lisää opintoja</span>
+                </a>
+
+            </div>
+        </nav>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
