@@ -1,0 +1,1072 @@
+body {
+    display: flex;
+    flex-direction: column;
+    background: white;
+    font-family: "Karla", sans-serif;
+    font-weight: 400;
+    min-height: 100vh;
+    margin: 0;
+    padding: 12px;
+}
+
+header,
+main {
+    position: relative;
+    width: 100%;
+    max-width: 400px;
+    box-sizing: border-box;
+    margin: 0 auto;
+    overflow-wrap: break-word;
+}
+
+main {
+    padding-bottom: 60px;
+}
+
+.takaisin {
+    width: 100%;
+    max-width: 400px;
+    margin: 10px auto 40px auto;
+    font-size: 13px;
+    font-weight: 500;
+    color: #505050;
+}
+
+.takaisin a {
+    display: flex;
+    align-items: center;
+}
+
+.paluunuoli {
+    font-family: 'Material Symbols Outlined';
+    font-size: 22px;
+    padding: 0px 5px 0px 0px;
+}
+
+.valilehdet {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    padding: 2px;
+    margin-top: 20px;
+    background: #FEF6F0;
+    border-radius: 50px;
+    box-shadow: inset 0 2px 4px #0000000D;
+    margin-bottom: 38px;
+}
+
+.tab {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+    padding: 10px 8px;
+    border-radius: 50px;
+    color: #595450;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.tab.aktiivinen {
+    background: #474651;
+    color: #FFFFFF;
+    box-shadow: 0 2px 4px #0000000D;
+}
+
+h1 {
+    font-family: "Mooli", sans-serif;
+    font-weight: 400;
+    font-size: 31px;
+    letter-spacing: -0.025em;
+    margin-bottom: 15px;
+}
+
+h2 {
+    font-family: "Mooli", sans-serif;
+    font-size: 22px;
+    font-weight: 400;
+    margin: -3px 0 15px -3px;
+    padding: 0 8px
+}
+
+h3 {
+    margin-top: 5px;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.375;
+    color: #333333;
+}
+
+.keskitetty-otsikko {
+    font-family: "Mooli", sans-serif;
+    text-align: center;
+    color: black;
+    font-size: 27px;
+}
+
+.h1-kurssisivu {
+    font-family: "Mooli", sans-serif;
+    font-weight: 400;
+    color: black;
+    font-size: 28px;
+    letter-spacing: -0.025em;
+    margin: 20px 0 20px;
+    text-align: left;
+}
+
+.h3-kurssisivu {
+    margin: 0 0;
+    padding: 0 25px 0 2px;
+    color: black;
+    font-size: 17px;
+    font-weight: 450;
+    line-height: 1.375;
+    word-break: normal;
+    overflow-wrap: normal;
+}
+
+.valmiit-otsikko {
+    font-family: "Mooli", sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    margin: 10px 0 8px 2px;
+    border-top: 1px solid #E8DED6;
+    padding-top: 28px;
+}
+
+.ylaosa-perusteksti {
+    font-size: 15px;
+    font-weight: 425;
+    line-height: 1.375;
+    color: #000000;
+    margin: 8px 4px 4px;
+}
+
+.ylaosa-ajankohta {
+    font-size: 13px;
+    line-height: 1.375;
+    color: #505050;
+    font-weight: 450;
+    margin-top: 8px;
+    text-transform: uppercase;
+}
+
+.kuva-kokonaisnakyma {
+    display: block;
+    margin: 16px 0px 27px 0px;
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    object-position: center 75%;
+    border-radius: 16px;
+}
+
+.kuva-lisaamisnakyma {
+    display: block;
+    margin: 16px 0px 25px 0px;
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    border-radius: 16px;
+}
+
+.kuva-pieni {
+    height: 85px;
+    width: 85px;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-top: 25px;
+    border: 1px solid #E8dED6;
+}
+
+.kurssisivun-ylaosa {
+    display: flex;
+    justify-content: flex-start;
+    gap: 19px;
+    padding-bottom: 24px;
+    margin: 0 0 25px;
+}
+
+.seuraavat-tehtavat {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 6px;
+}
+
+.tehtavakortti {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: black;
+    gap: 12px;
+    padding: 14px 16px;
+
+    background-color: #FEF6F0;
+    border: 1px solid #E8dED6;
+    border-radius: 16px;
+    box-shadow: 0 1px 1px #0000000D;
+
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.tehtavatiedot {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    padding-right: 8px;
+}
+
+.tehtavakortti-kurssin-nimi {
+    font-size: 13.5px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #505050;
+    margin-bottom: 3px;
+}
+
+.kuvake {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+
+    font-size: 13px;
+    font-weight: 500;
+    color: #505050;
+    white-space: nowrap;
+}
+
+.kuvake svg {
+    width: 17px;
+    height: 17px;
+    flex-shrink: 0;
+    fill: none;
+    stroke: #474651;
+    stroke-width: 1.5;
+}
+
+.seuraavat-palautusaika {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    flex-shrink: 0;
+
+    font-size: 12px;
+    line-height: 1.25;
+    text-align: right;
+    color: #505050;
+    white-space: nowrap;
+}
+
+.jaljella {
+    padding: 3px 10px;
+    border: 1px solid white;
+    border-radius: 50px;
+    margin: 11px 0;
+
+    font-size: 12px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.palautukseen-0-3-pv {
+    background-color: #F6F9B1;
+}
+
+.palautukseen-4-6-pv {
+    background-color: #F3E6C9;
+}
+
+.palautukseen-7-10-pv {
+    background-color: #E8E8D8;
+}
+
+.palautukseen-11-14-pv {
+    background-color: #D2E1F2;
+}
+
+.palautukseen-yli-14-pv {
+    background-color: #DCD5FB;
+}
+
+.palautus-myohassa {
+    background-color: #D0CECE;
+}
+
+.kurssisi-otsikkorivi {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 43px 0px 0px -3px;
+    cursor: pointer;
+}
+
+.kurssit-pudotusnuoli {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: #474651;
+    transition: transform 0.2s ease;
+}
+
+.kurssit-pudotusnuoli svg {
+    width: 16px;
+    height: 16px;
+    fill: none;
+    stroke: white;
+    stroke-width: 2.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.kurssitiedot {
+    margin: 0 3px 22px;
+}
+
+.kurssitiedot[closed] .kurssit-pudotusnuoli {
+    transform: rotate(180deg);
+}
+
+.kurssikortti {
+    display: flex;
+    flex-direction: column;
+    border-bottom: 1px solid #E8DED6;
+    margin: 10px 0 20px;
+}
+
+.kurssikortti-otsikkorivi {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 2px;
+}
+
+.kurssikortti h3 {
+    margin: 0 0 10px;
+    font-size: 18px;
+}
+
+.avausnuoli {
+    font-family: 'Material Symbols Outlined';
+    font-size: 20px;
+    flex-shrink: 0;
+}
+
+.kurssikortti:last-child {
+    border-bottom: none;
+}
+
+.edistymispalkki {
+    width: 100%;
+    height: 10px;
+    overflow: hidden;
+    border-radius: 50px;
+    background-color: #E8E8E8;
+}
+
+.edistymispalkki-taytto {
+    height: 100%;
+    border-radius: 50px;
+    background-color: #519B4D;
+    transition: width 0.5s ease;
+}
+
+.kurssi-edistymistiedot {
+    display: flex;
+    justify-content: space-between;
+    padding: 7px 0px;
+    font-size: 12px;
+    color: #333333;
+}
+
+.valmiina {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 9px;
+    font-size: 13px;
+}
+
+.valmiina-piste {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: #519B4D;
+    margin: 3px 4px;
+}
+
+.tehtava-check {
+    width: 20px;
+    height: 20px;
+    min-width: 20px;
+    min-height: 20px;
+    box-sizing: border-box;
+    margin: 2px 0 0;
+    padding: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 2px solid #8C8989;
+    border-radius: 50%;
+    background-color: white;
+    box-shadow: 0 1px 2px #0000000D;
+
+    cursor: pointer;
+    transition: border-color 0.2s ease;
+}
+
+.tehtava-check:hover {
+    border-color: #519B4D;
+}
+
+.tehtava-check.valittu {
+    background-color: #519B4D;
+    color: white;
+}
+
+.tehtava-check .material-symbols-outlined {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.tehtavakortti-kurssinakyma {
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+    cursor: default;
+    gap: 14px;
+    margin: 0 10px 18px;
+}
+
+.tehtavakortti-otsikkorivi {
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    word-break: normal;
+    overflow-wrap: normal;
+}
+
+.tehtavakortti-otsikkorivi>.jaljella {
+    position: absolute;
+    top: 0;
+    right: 0;
+    margin: 0;
+}
+
+.tehtavan-sisalto {
+    flex: 1;
+    min-width: 0;
+}
+
+.tehtavan-tiedot {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    margin-left: 30px;
+}
+
+.tehtavan-tiedot .kello {
+    font-size: 13px;
+    color: #474651;
+    margin-left: 14px;
+}
+
+.kuvauspainike {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    margin: 0;
+    padding: 12px 0;
+    border: none;
+    outline: none;
+    box-shadow: none;
+    color: #000000;
+    font-size: 13px;
+    font-weight: 400;
+    cursor: pointer;
+}
+
+.kuvauspainike .kuvausnuoli {
+    font-size: 18px;
+}
+
+.rotate-90 {
+    transform: rotate(90deg);
+}
+
+.rotate-180 {
+    transform: rotate(180deg);
+}
+
+.tehtavan-kuvaus {
+    box-sizing: border-box;
+    padding: 4px 4px;
+    font-size: 12px;
+    line-height: 1.375;
+    color: #000000;
+}
+
+.tehtavan-kuvausalue {
+    width: 100%;
+}
+
+.hidden {
+    display: none;
+}
+
+.valivaiheet {
+    padding: 12px;
+    border: 1px solid #E8DED6;
+    border-radius: 12px;
+    background-color: white;
+    margin-top: 4px;
+}
+
+.valivaiheet-kuvake {
+    color: #519B4D;
+}
+
+.valivaiheet-ylarivi {
+    display: flex;
+    width: 100%;
+    gap: 8px;
+    margin: 0;
+    padding: 4px 0;
+    color: #000000;
+    font-size: 15px;
+    font-weight: 600;
+    text-align: left;
+}
+
+.valivaiheet-otsikkoryhma {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.valivaiheet-maara {
+    font-size: 12px;
+    font-weight: 400;
+    color: #505050;
+}
+
+.valivaiheet-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 12px 2px 4px;
+}
+
+.valivaihe {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    color: #505050;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.valivaihe-check {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 16px;
+    height: 16px;
+    border: 1.5px solid #8C8989;
+    border-radius: 50%;
+    background-color: white;
+}
+
+.tehtavakortti-kuvakkeet {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 8px;
+    padding-top: 8px;
+}
+
+.tehtava-toiminto {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin: 0;
+    padding: 4px 10px;
+    border: none;
+    border-radius: 50px;
+    color: #505050;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.tehtava-toiminto .material-symbols-outlined {
+    font-size: 18px;
+}
+
+.painike {
+    font-size: 15px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    width: fit-content;
+    margin: 5px auto 0;
+    padding: 12px 26px;
+
+    border: none;
+    border-radius: 50px;
+    background-color: #474651;
+    color: #FFFFFF;
+
+    text-decoration: none;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.painike:active {
+    transform: scale(0.97);
+}
+
+.plus-merkki {
+    width: 15px;
+    height: 15px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+}
+
+.nappiosio {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.painike.tallenna-nappi {
+    margin: 25px auto 0 auto;
+}
+
+.painike.peruuta-nappi {
+    margin: 0 auto 32px auto;
+    color: #474651;
+    background: none;
+    box-shadow: none;
+}
+
+.painike:active {
+    transform: scale(0.97);
+}
+
+.lisaa-tehtava {
+    display: flex;
+    justify-content: center;
+    margin: 32px 0 8px;
+}
+
+.valmiit-suoritukset {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: 32px 10px 18px;
+}
+
+.valmis-kuvake {
+    color: #519B4D;
+    font-size: 20px;
+}
+
+.tehtavakortti.tehtava-valmis {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    background: #F3F6F0;
+    color: #4C4C4C;
+    margin: 0;
+    padding: 16px;
+    min-width: 0;
+}
+
+.valmiin-tehtavan-sisalto {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+}
+
+.valmiin-tehtavan-tekstit {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.valmiin-tehtavan-nimi {
+    color: #000000;
+    font-size: 16px;
+    line-height: 1.375;
+    font-weight: 500;
+    overflow-wrap: break-word;
+    margin-bottom: 10px;
+}
+
+.valmiin-tehtavan-arvio {
+    color: #4C4C4C;
+    font-size: 13px;
+}
+
+.valmis-merkinta {
+    background: #FFFFFF;
+    color: #262626;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 4px 12px;
+    border: 1px solid #E8DED6;
+    border-radius: 20px;
+}
+
+.poista-kurssi {
+    display: flex;
+    align-items: center;
+    justify-content: right;
+    gap: 7px;
+    color: #505050;
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+    margin: 40px 10px 20px;
+    padding: 0 5px;
+    cursor: pointer;
+}
+
+.pilko-opintoja-kortti {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 13px 15px;
+    background: #FFFFFF;
+    border: 1px solid #E5DCCE;
+    border-radius: 12px;
+    box-shadow: 0 0 3px #0000000D;
+    margin: -10px 10px 30px;
+}
+
+.kortin-kuvake-tausta {
+    background: #E2F0D9;
+    width: 34px;
+    height: 34px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+}
+
+.kortin-kuvake-kuva {
+    font-size: 20px;
+    color: #519B4D;
+}
+
+#pilko-opintoja-otsikko {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.35;
+    color: #262626;
+}
+
+.pilko-opintoja-kortti p {
+    margin: 2px 0 0;
+    font-size: 13px;
+    line-height: 1.6;
+    color: #505050;
+}
+
+.lomake {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.lomakkeen-osa {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.painoarvo {
+    margin-top: -5px;
+}
+
+.lomakkeen-osa label {
+    font-size: 14px;
+    font-weight: 700;
+    color: #262626;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 3px 0 1px;
+}
+
+.lomakekentta {
+    position: relative;
+    background: #FFFFFF;
+    border: 1px solid #E5DCCE;
+    border-radius: 12px;
+    box-shadow: 0 1px 3px #0000000D;
+}
+
+.lomakekentta.kuvaus {
+    height: 120px;
+    margin-bottom: 8px;
+}
+
+.lomakekentta.kuvaus textarea {
+    width: 100%;
+    height: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    border: none;
+    border-radius: 12px;
+    resize: vertical;
+    font-family: "Karla", sans-serif;
+    font-size: 14px;
+    color: black;
+    line-height: 1.5;
+}
+
+.lomakekentta.kuvaus textarea:focus {
+    outline: none;
+}
+
+.lomakekentta select {
+    width: 100%;
+    height: 44px;
+    padding: 0 40px 0 12px;
+    border: none;
+    border-radius: 12px;
+    appearance: none;
+    font-family: "Karla", sans-serif;
+    font-size: 14px;
+    color: #262626;
+    cursor: pointer;
+}
+
+.lomakekentta:focus-within {
+    border-color: #99C879;
+    box-shadow: 0 0 0 2px #99C879;
+}
+
+.lomakekentta input {
+    width: 100%;
+    height: 44px;
+    box-sizing: border-box;
+    padding: 0 12px;
+    border: none;
+    border-radius: 12px;
+    font-family: "Karla", sans-serif;
+    font-size: 14px;
+    color: #505050;
+}
+
+.lomakekentta input::placeholder {
+    color: #666666;
+}
+
+.lomakekentta input:focus {
+    outline: none;
+}
+
+.lomakekentta select:focus {
+    outline: none;
+}
+
+.lomake-nuoli {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #4C4C4C;
+    font-size: 20px;
+    pointer-events: none;
+}
+
+.ajankohta-rivi {
+    display: flex;
+    gap: 10px;
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+.ajankohta-rivi .lomakekentta {
+    flex: 1;
+    min-width: 0;
+    margin-bottom: 20px;
+}
+
+.tyhja {
+    padding: 0px 0;
+    text-align: center;
+    font-size: 14px;
+    font-style: italic;
+    color: #505050;
+    margin: 6px 0 0;
+}
+
+.valivaiheen-lisaysrivi {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+}
+
+.valivaiheen-lisayskentta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex: 1;
+    min-width: 0;
+    height: 44px;
+    padding: 0 12px;
+    background: #FFFFFF;
+    border: 1px solid #E5DCCE;
+    border-radius: 12px;
+    box-shadow: 0 1px 3px #0000000D;
+    box-sizing: border-box;
+}
+
+.valivaiheen-lisayskentta:focus-within {
+    border-color: #99C879;
+    box-shadow: 0 0 0 2px #99C879;
+}
+
+.valivaiheen-lisayskentta input {
+    width: 100%;
+    min-width: 0;
+    border: none;
+    outline: none;
+    font-family: 'Karla', sans-serif;
+    font-size: 14px;
+    color: #505050;
+}
+
+.valivaiheen-lisayskentta input::placeholder {
+    color: #666666;
+}
+
+.pyorea-lisaysnappi {
+    flex-shrink: 0;
+    width: 25px;
+    height: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+    background: #474651;
+    color: #FFFFFF;
+    cursor: pointer;
+}
+
+.pyorea-lisaysnappi span {
+    font-size: 18px;
+}
+
+.lomakekentta input[type="date"],
+.lomakekentta input[type="time"] {
+    display: block;
+    width: 100%;
+    height: 44px;
+    box-sizing: border-box;
+    padding: 0 10px;
+    border: none;
+    border-radius: 12px;
+    font-family: "Karla", sans-serif;
+    font-size: 14px;
+    color: #262626;
+    accent-color: #99C879;
+}
+
+.lomakekentta input[type="date"]:focus,
+.lomakekentta input[type="time"]:focus {
+    outline: none;
+}
+
+input,
+select,
+textarea {
+    background-color: #FFFFFF;
+    color: #000000;
+}
+
+.alavalikko {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    background: #FFFFFF;
+}
+
+.alavalikko-sisalto {
+    width: 100%;
+    max-width: 500px;
+    display: flex;
+    justify-content: space-around;
+    margin: 0 auto;
+}
+
+.valikko-linkki {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    min-height: 44px;
+    padding: 4px 0;
+
+    border: none;
+    background: none;
+    color: #505050;
+
+    font-size: 11px;
+    font-weight: 500;
+    text-align: center;
+    cursor: pointer;
+}
+
+.valikko-linkki svg {
+    width: 15px;
+    height: 15px;
+}
+
+.valikko-linkki .material-symbols-outlined {
+    font-size: 22px;
+}
+
+.valikko-linkki.aktiivinen {
+    color: #519b4d;
+}
